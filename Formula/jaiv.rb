@@ -11,7 +11,7 @@ class Jaiv < Formula
 
   def install
     # The script starts with `#!/usr/bin/env -S python3 -I`: point it at brew's Python, keeping -I.
-    inreplace "jaiv", /\A#!.*$/, "#!#{Formula["python@3.14"].opt_bin}/python3.14 -I"
+    inreplace "jaiv", /\A#!.*$/, "#!#{formula_opt_bin("python@3.14")}/python3.14 -I"
     bin.install "jaiv"
     bash_completion.install "completions/jaiv.bash" => "jaiv"
     zsh_completion.install "completions/jaiv.zsh" => "_jaiv"
