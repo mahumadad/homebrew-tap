@@ -3,15 +3,17 @@ class Jaiv < Formula
   homepage "https://github.com/mahumadad/jaiv"
   # url "https://github.com/mahumadad/jaiv/archive/refs/tags/v0.1.0.tar.gz"
   url "file:///tmp/jaiv-tap-test/jaiv-0.1.0.tar.gz"
-  sha256 "01ce1c5311aa049e69fb97067fa9054edf251d657eaf488e183ca1f25f4e847a"
+  sha256 "cf41ead4eefa6e15cc10fe3c4c61cbb477ddc29f27d5e6c66ebed4a4b3101adc"
   license "GPL-3.0-only"
 
-  depends_on "python@3.14"
-  depends_on "terminal-notifier" => :recommended
+  depends_on "python@3.15"
+  on_macos do
+    depends_on "terminal-notifier" => :recommended
+  end
 
   def install
     # The script starts with `#!/usr/bin/env -S python3 -I`: point it at brew's Python, keeping -I.
-    inreplace "jaiv", /\A#!.*$/, "#!#{formula_opt_bin("python@3.14")}/python3.14 -I"
+    inreplace "jaiv", /\A#!.*$/, "#!#{formula_opt_bin("python@3.15")}/python3.15 -I"
     bin.install "jaiv"
     bash_completion.install "completions/jaiv.bash" => "jaiv"
     zsh_completion.install "completions/jaiv.zsh" => "_jaiv"
