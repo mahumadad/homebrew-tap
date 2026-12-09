@@ -4,7 +4,7 @@ class Jaiv < Formula
   # url "https://github.com/mahumadad/jaiv/archive/refs/tags/v0.1.0.tar.gz"
   url "file:///tmp/jaiv-tap-test/jaiv-0.1.0.tar.gz"
   sha256 "cf41ead4eefa6e15cc10fe3c4c61cbb477ddc29f27d5e6c66ebed4a4b3101adc"
-  license "GPL-3.0-only"
+  license "MIT"
 
   depends_on "python@3.15"
   on_macos do
