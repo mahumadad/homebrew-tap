@@ -1,9 +1,8 @@
 class Jaiv < Formula
   desc "Watch all your Claude Code agents live, across all your accounts"
   homepage "https://github.com/mahumadad/jaiv"
-  # url "https://github.com/mahumadad/jaiv/archive/refs/tags/v0.1.0.tar.gz"
-  url "file:///tmp/jaiv-tap-test/jaiv-0.1.0.tar.gz"
-  sha256 "cf41ead4eefa6e15cc10fe3c4c61cbb477ddc29f27d5e6c66ebed4a4b3101adc"
+  url "https://github.com/mahumadad/jaiv/archive/refs/tags/v0.2.0.tar.gz"
+  sha256 "62fd5a965379c323c95f0f030e6b7270c44edf73ee572a3dfcdaeae02f61da6f"
   license "MIT"
 
   depends_on "python@3.15"
